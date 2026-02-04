@@ -102,11 +102,6 @@ marketing-campaign-analysis-sql/
 └── README.md
 
 
-### 🔗 Quick Navigation
-- 📂 **SQL Analysis Script:** [`sql/marketing_analysis.sql`](sql/marketing_analysis.sql)
-- 📂 **Dataset:** [`data/marketing_campaign_dataset.csv`](data/marketing_campaign_dataset.csv)
-- 📂 **Dashboard Link:** [`dashboard/marketing_dashboard_google_sheets_link.txt.txt`](dashboard/marketing_dashboard_google_sheets_link.txt.txt)
-
 
 ## 🎯 Conclusion
 
